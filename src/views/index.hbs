@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{title}}</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  {{> header}}
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <h2>Gunakan website ini untuk menemukan informasi cuaca</h2>
+        <p>
+          Cari informasi cuaca berdasarkan nama kota atau daerah.
+          Hasil akan menampilkan kondisi, suhu, dan kelembaban.
+        </p>
+
+        <form id="weather-form" class="search-form">
+          <input type="text" id="address" placeholder="Contoh: Padang" />
+          <button type="submit">Cari Cuaca</button>
+        </form>
+
+        <div id="result" class="result-box"></div>
+      </div>
+
+      <div class="hero-right">
+        <img src="/images/IlustrasiAwan.png" alt="weather" class="hero-img" />
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2025 - Muhammad Jimmy Al Afif</div>
+  </footer>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

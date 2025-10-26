@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{title}}</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  {{> header}}
+
+  <main class="container">
+    <section class="card">
+      <h2>{{title}}</h2>
+
+      {{#if error}}
+        <p class="error">{{error}}</p>
+      {{else}}
+        <div class="grid-berita">
+          {{#each berita}}
+            <article class="berita-card">
+              <h3>{{this.title}}</h3>
+              <p>{{this.description}}</p>
+              <p><strong>Sumber:</strong> {{this.source}}</p>
+              <a href="{{this.url}}" target="_blank" class="read-more">Baca selengkapnya</a>
+            </article>
+          {{/each}}
+        </div>
+      {{/if}}
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2025 - Muhammad Jimmy Al Afif</div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,198 @@
+/* Reset sederhana */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header-container {
+  display: flex;
+  flex-direction: column; /* judul di atas, menu di bawah */
+  align-items: center;
+  padding: 10px 0;
+}
+
+.site-title {
+  color: #fff;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* Body & container */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f0f4f8;
+  color: #333;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 0;
+  flex: 1; /* agar main mengisi ruang */
+}
+
+/* Header & nav */
+header {
+  background-color: #0077b6;
+  padding: 15px 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #90e0ef;
+}
+
+/* Hero section */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.hero-left {
+  flex: 1;
+  min-width: 280px;
+}
+
+.hero-left h2 {
+  color: #023e8a;
+  margin-bottom: 10px;
+}
+
+.hero-left p {
+  margin-bottom: 15px;
+}
+
+.search-form {
+  display: flex;
+  gap: 10px;
+}
+
+.search-form input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.search-form button {
+  padding: 10px 15px;
+  background-color: #0077b6;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.search-form button:hover {
+  background-color: #023e8a;
+}
+
+/* Hero image */
+.hero-right {
+  flex: 1;
+  min-width: 280px;
+}
+
+.hero-img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Cards untuk halaman Tentang / Bantuan / Berita */
+.card {
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+/* Profile di Tentang Saya */
+.profile {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.profile-pic {
+  width: 200px;
+  border-radius: 50%;
+}
+
+.profile-info h3 {
+  color: #0077b6;
+  margin-bottom: 10px;
+}
+
+.profile-info p {
+  margin-bottom: 8px;
+}
+
+/* FAQ */
+.faq li {
+  margin-bottom: 15px;
+}
+
+.faq li p {
+  margin-top: 5px;
+}
+
+/* Berita grid */
+.grid-berita {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.berita-card {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 10px;
+  color: #0077b6;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.read-more:hover {
+  color: #023e8a;
+}
+
+/* Footer selalu di bawah */
+.site-footer {
+  background-color: #0077b6;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: auto;
+  flex-shrink: 0;
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{title}}</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  {{> header}}
+
+  <main class="container">
+    <section class="card">
+      <h2>{{title}}</h2>
+
+      <h3>FAQ</h3>
+      <ol class="faq">
+        <li>
+          <strong>a. Halaman ini digunakan untuk apa?</strong>
+          <p>Halaman ini memberikan panduan penggunaan aplikasi serta informasi tentang fitur yang tersedia, seperti pencarian cuaca dan berita terkini.</p>
+        </li>
+        <li>
+          <strong>b. Apa itu API?</strong>
+          <p>API (Application Programming Interface) adalah antarmuka yang memungkinkan dua aplikasi berkomunikasi dan bertukar data. Pada aplikasi ini, API digunakan untuk mendapatkan data cuaca dan berita.</p>
+        </li>
+        <li>
+          <strong>c. API apa yang digunakan dalam aplikasi ini?</strong>
+          <p>Aplikasi ini menggunakan beberapa API eksternal:</p>
+          <ul>
+            <li>Nominatim (OpenStreetMap) — untuk geocoding (mencari koordinat berdasarkan nama lokasi).</li>
+            <li>WeatherStack — untuk mendapatkan data cuaca.</li>
+            <li>MediaStack — untuk mendapatkan berita terkini.</li>
+          </ul>
+        </li>
+        <li>
+          <strong>d. Salah satu pola arsitektur API adalah RESTful</strong>
+          <p>RESTful API menggunakan metode HTTP (seperti GET, POST) dan pertukaran data biasanya dalam format JSON. API ini bersifat stateless dan mudah diintegrasikan.</p>
+        </li>
+      </ol>
+
+      <h3>Diagram API</h3>
+      <p>Diagram di bawah ini menjelaskan alur permintaan data dari aplikasi ke layanan eksternal.</p>
+      <img src="/images/DiagramAPI.png" alt="diagram api" style="width:100%;border-radius:8px" />
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2025 - Muhammad Jimmy Al Afif</div>
+  </footer>
+
+</body>
+</html>
