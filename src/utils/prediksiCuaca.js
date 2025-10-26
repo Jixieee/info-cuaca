@@ -1,4 +1,4 @@
-const request = require('postman-request')
+const request = require('request')
 
 const forecast = (latitude, longitude, locationName, callback) => {
   if (!latitude || !longitude) return callback('Koordinat tidak valid', undefined)

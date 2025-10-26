@@ -1,4 +1,4 @@
-const request = require('postman-request')
+const request = require('request')
 
 const geocode = (address, callback) => {
   if (!address) return callback('Lokasi tidak boleh kosong', undefined)
